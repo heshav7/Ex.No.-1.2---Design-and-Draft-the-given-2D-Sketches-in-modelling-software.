@@ -33,7 +33,8 @@
  
  
  ## SKETCH
- ![image](https://user-images.githubusercontent.com/113594316/198233336-dd9f5c19-481b-486a-928a-99c32a732f89.png)
+<img width="707" height="522" alt="image" src="https://github.com/user-attachments/assets/7a1cfe42-da8b-4a9a-a585-ab96653bb236" />
+
 
  ## OUTPUT
  <img width="913" height="651" alt="image" src="https://github.com/user-attachments/assets/e54a4c63-459d-464a-9975-14e6ff0bdd99" />
