@@ -32,10 +32,8 @@
  ![image](https://user-images.githubusercontent.com/113594316/198233011-28615257-fc2b-4c81-852a-49722c948e07.png)
  
  
- ## SKETCH
-<img width="707" height="522" alt="image" src="https://github.com/user-attachments/assets/7a1cfe42-da8b-4a9a-a585-ab96653bb236" />
-
-
+ ## SKETCH 
+  ![image](https://user-images.githubusercontent.com/113594316/198233336-dd9f5c19-481b-486a-928a-99c32a732f89.png)
  ## OUTPUT
  <img width="707" height="522" alt="image" src="https://github.com/user-attachments/assets/2a3cda33-4561-43f3-868a-8202c073e62d" />
 
