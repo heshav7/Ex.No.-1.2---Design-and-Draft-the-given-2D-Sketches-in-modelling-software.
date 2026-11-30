@@ -1,4 +1,4 @@
-# Ex.No.-1.2-Design and Draft the given 2D Sketches in modelling software.
+<img width="1561" height="1189" alt="image" src="https://github.com/user-attachments/assets/d6ecb68a-6e06-4036-9a46-4749e74edf9d" /># Ex.No.-1.2-Design and Draft the given 2D Sketches in modelling software.
 
 ## AIM
  To sketch the given drawing with dimensions using fusion 360 tool.
@@ -25,12 +25,18 @@
  
  6.	After finishing the sketch use finish sketch option to finalize the sketch.
  ![image](https://user-images.githubusercontent.com/113594316/198232907-8275f39c-9031-4cf4-b0c4-8eb568e477ab.png)
+ 
  7.	After finishing the sketch switch to drawing mode to plot the sketch in ISO standard
+
+<img width="351" height="936" alt="image" src="https://github.com/user-attachments/assets/9700bb13-be99-41f3-ac85-29a0c11de1c2" />
+
  
- ![image](https://user-images.githubusercontent.com/113594316/198232997-7172a35b-79a2-45e4-88a3-5e741b4d90ce.png)
- 
- ![image](https://user-images.githubusercontent.com/113594316/198233011-28615257-fc2b-4c81-852a-49722c948e07.png)
- 
+ <img width="1561" height="1189" alt="image" src="https://github.com/user-attachments/assets/33cb29b5-6a3f-4da6-b4ac-73f46bf64b0b" />
+
+
+<img width="1251" height="1105" alt="image" src="https://github.com/user-attachments/assets/8fd5a503-8f6e-4410-9798-840569ea6bea" />
+
+
  
  ## SKETCH 
   ![image](https://user-images.githubusercontent.com/113594316/198233336-dd9f5c19-481b-486a-928a-99c32a732f89.png)
